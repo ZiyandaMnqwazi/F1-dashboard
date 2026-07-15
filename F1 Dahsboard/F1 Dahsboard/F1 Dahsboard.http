@@ -1,0 +1,6 @@
+@F1_Dahsboard_HostAddress = http://localhost:5095
+
+GET {{F1_Dahsboard_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
